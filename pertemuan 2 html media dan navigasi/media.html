@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio & Blog - Andi Pratama</title>
+</head>
+<body>
+
+  <!-- BAGIAN HEADER & NAVIGASI -->
+  <header>
+    <h1>Andi Pratama</h1>
+    <p>Catatan Belajar Web Development & Portofolio Pribadi</p>
+    
+    <nav>
+      <ul>
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#artikel">Artikel Terbaru</a></li>
+        <li><a href="#jadwal">Jadwal Belajar</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <!-- BAGIAN KONTEN UTAMA -->
+  <main>
+
+    <!-- Section 1: Profil & Media Gambar -->
+    <section id="tentang">
+      <h2>Tentang Saya</h2>
+      <!-- Ganti src menjadi "images/profil.jpg" jika sudah menaruh foto di folder lokal -->
+      <img 
+        src="fotosaya.png" 
+        alt="Foto profil" 
+        width="180"
+      >
+      <p>
+        Halo! Selamat datang di halaman
+        portofolio statis saya. Halaman ini dibangun menggunakan 
+        <strong>Semantic HTML5</strong> agar struktur dokumen mudah dipahami oleh browser maupun pembaca layar.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Section 2: Artikel Blog -->
+    <section id="artikel">
+      <h2>Artikel Pilihan</h2>
+      <article>
+        <h3>Mengapa Struktur Semantik Penting bagi Pemula?</h3>
+        <p><small>Dipublikasikan pada: 12 Desember 2026 | Kategori: HTML5</small></p>
+        <p>
+          Saat pertama kali belajar HTML, banyak pemula cenderung membungkus semua elemen menggunakan 
+          tag <code>&lt;div&gt;</code>. Padahal, penggunaan tag seperti <code>&lt;header&gt;</code>, 
+          <code>&lt;article&gt;</code>, dan <code>&lt;footer&gt;</code> membuat kode jauh lebih rapi 
+          serta meningkatkan peringkat SEO halaman web.
+        </p>
+      </article>
+    </section>
+
+    <hr>
+
+    <!-- Section 3: Tabel Jadwal Belajar -->
+    <section id="jadwal">
+      <h2>Jadwal Latihan Coding Mingguan</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Hari</th>
+            <th>Fokus Topik</th>
+            <th>Durasi</th>
+            <th>Target Output</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Senin</td>
+            <td>HTML Media &amp; Navigasi</td>
+            <td>90 Menit</td>
+            <td>Halaman Portofolio Statis</td>
+          </tr>
+          <tr>
+            <td>Rabu</td>
+            <td>HTML Forms &amp; Validasi</td>
+            <td>90 Menit</td>
+            <td>Formulir Pendaftaran</td>
+          </tr>
+          <tr>
+            <td>Jumat</td>
+            <td>CSS Dasar &amp; Box Model</td>
+            <td>120 Menit</td>
+            <td>Kartu Profil Digital</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <!-- BAGIAN FOOTER & TAUTAN EKSTERNAL -->
+  <footer id="kontak">
+    <hr>
+    <h3>Terhubung dengan Saya</h3>
+    <ul>
+      <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Profil GitHub</a></li>
+      <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="mailto:andi.pratama@example.com">Kirim Email Langsung</a></li>
+    </ul>
+    <p><small>&copy; 2026 Andi Pratama. Dibuat untuk Praktik Pertemuan 2.</small></p>
+  </footer>
+
+</body>
+</html>

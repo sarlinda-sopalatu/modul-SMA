@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* 1. NAVBAR (FLEXBOX LEVEL 1) */
+.navbar {
+  background-color: #ffffff;
+  padding: 16px 48px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between; /* Logo di kiri, menu di kanan */
+  align-items: center;            /* Rata tengah vertikal */
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+/* DAFTAR MENU (FLEXBOX LEVEL 2) */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* 2. KONTEN & HEADER SECTION */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.section-header p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* 3. GRID KARTU PRICING (FLEXBOX LEVEL 3) */
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /* Tinggi semua kartu seragam */
+  gap: 24px;
+  flex-wrap: wrap;      /* Turun ke bawah jika layar tidak muat */
+}
+
+/* KARTU PAKET (FLEX COLUMN DI DALAM KARTU) */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px 24px;
+  width: 320px;
+  display: flex;
+  flex-direction: column; /* Isi kartu tersusun vertikal */
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* Aksen Khusus Kartu Populer */
+.card-popular {
+  border: 2px solid #2563eb;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
+}
+
+.badge-popular {
+  align-self: flex-start;
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.plan-name {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.plan-desc {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+/* Daftar Fitur */
+.features {
+  list-style: none;
+  margin-bottom: 32px;
+  flex-grow: 1; /* Mendorong tombol di bawah agar selalu sejajar rata bawah */
+}
+
+.features li {
+  font-size: 14px;
+  color: #334155;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* Tombol Aksi */
+.btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+.btn-outline {
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+}
+
+.btn-outline:hover {
+  background-color: #f1f5f9;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}

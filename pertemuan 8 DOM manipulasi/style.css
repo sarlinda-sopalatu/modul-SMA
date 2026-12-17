@@ -1,0 +1,181 @@
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Tema Default: Light Mode */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+}
+
+.badge {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+/* Tombol Dark/Light Mode */
+.btn-tema {
+  background-color: #0f172a;
+  color: #f8fafc;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.btn-tema:hover {
+  opacity: 0.9;
+}
+
+/* Area Tengah */
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Kartu Counter */
+.card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 28px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+/* Tampilan Angka Besar */
+.counter-display {
+  font-size: 72px;
+  font-weight: 800;
+  margin: 16px 0 28px;
+  color: #2563eb;
+  transition: color 0.2s ease;
+}
+
+/* Warna dinamis yang akan diatur via classList di JS */
+.positif {
+  color: #16a34a; /* Hijau jika angka > 0 */
+}
+
+.negatif {
+  color: #dc2626; /* Merah jika angka < 0 */
+}
+
+/* Tombol Aksi */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-kurang {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.btn-reset {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.btn-tambah {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+/* =================================================
+   TEMA DARK MODE (Aktif saat body punya .dark-mode)
+   ================================================= */
+body.dark-mode {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+body.dark-mode .card {
+  background-color: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .subtitle {
+  color: #94a3b8;
+}
+
+body.dark-mode .badge {
+  background-color: #1e3a8a;
+  color: #bfdbfe;
+}
+
+body.dark-mode .btn-tema {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+body.dark-mode .counter-display {
+  color: #60a5fa;
+}
+
+body.dark-mode .counter-display.positif {
+  color: #4ade80;
+}
+
+body.dark-mode .counter-display.negatif {
+  color: #f87171;
+}

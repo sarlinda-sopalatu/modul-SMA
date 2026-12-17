@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pertemuan 9 - Aplikasi To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="todo-card">
+    <span class="badge">Pertemuan 9: Events &amp; Array</span>
+    <h1>Daftar Tugas Harian</h1>
+    <p class="subtitle">Tambahkan tugas baru, lalu hapus jika sudah selesai dikerjakan.</p>
+
+    <!-- Form Tambah Tugas -->
+    <form id="form-tugas" class="todo-form">
+      <input 
+        type="text" 
+        id="input-tugas" 
+        placeholder="Tulis tugas baru (misal: Latihan JS)..." 
+        autocomplete="off"
+      >
+      <button type="submit" class="btn-tambah">Tambah</button>
+    </form>
+
+    <!-- Info Jumlah Tugas -->
+    <div class="status-bar">
+      <span id="jumlah-tugas">Total: 0 tugas</span>
+    </div>
+
+    <!-- Daftar Tugas (diisi otomatis oleh JavaScript) -->
+    <ul id="daftar-tugas" class="todo-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

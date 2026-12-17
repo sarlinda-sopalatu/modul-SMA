@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pendaftaran Workshop Web</title>
+</head>
+<body>
+
+  <header>
+    <h1>Formulir Pendaftaran Workshop Web Dasar 2026</h1>
+    <p>Silakan lengkapi data di bawah ini dengan benar untuk mendaftar kelas praktik HTML, CSS, dan JavaScript.</p>
+    <hr>
+  </header>
+
+  <main>
+    <form action="#" method="POST">
+
+      <!-- KELOMPOK 1: DATA PRIBADI -->
+      <fieldset>
+        <legend><strong>1. Data Pribadi Peserta</strong></legend>
+
+        <p>
+          <label for="nama">Nama Lengkap:</label><br>
+          <input 
+            type="text" 
+            id="nama" 
+            name="nama_lengkap" 
+            placeholder="Masukkan nama lengkap sesuai KTP/KTM" 
+            required
+          >
+        </p>
+
+        <p>
+          <label for="email">Alamat Email Aktif:</label><br>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="contoh@email.com" 
+            required
+          >
+        </p>
+
+        <p>
+          <label for="password">Buat Kata Sandi Akun Peserta:</label><br>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            placeholder="Minimal 6 karakter" 
+            minlength="6" 
+            required
+          >
+        </p>
+
+        <p>
+          <label for="tgl-lahir">Tanggal Lahir:</label><br>
+          <input type="date" id="tgl-lahir" name="tanggal_lahir" required>
+        </p>
+
+        <p>
+          <label for="usia">Usia (Tahun):</label><br>
+          <input 
+            type="number" 
+            id="usia" 
+            name="usia" 
+            min="13" 
+            max="65" 
+            placeholder="13 - 65" 
+            required
+          >
+        </p>
+
+        <p>
+          <label for="kota">Kota Domisili:</label><br>
+          <select id="kota" name="kota" required>
+            <option value="">-- Pilih Kota Asal --</option>
+            <option value="makassar">Makassar</option>
+            <option value="jakarta">Jakarta</option>
+            <option value="bandung">Bandung</option>
+            <option value="surabaya">Surabaya</option>
+            <option value="lainnya">Kota Lainnya</option>
+          </select>
+        </p>
+      </fieldset>
+
+      <br>
+
+      <!-- KELOMPOK 2: PREFERENSI KELAS & SURVEI -->
+      <fieldset>
+        <legend><strong>2. Preferensi Kelas &amp; Survei Singkat</strong></legend>
+
+        <p>
+          <strong>Pilih Jadwal Sesi (Pilih satu):</strong><br>
+          <input type="radio" id="sesi-pagi" name="sesi_kelas" value="pagi" required>
+          <label for="sesi-pagi">Sesi Pagi (09.00 – 11.30 WITA)</label><br>
+
+          <input type="radio" id="sesi-malam" name="sesi_kelas" value="malam">
+          <label for="sesi-malam">Sesi Malam (19.30 – 21.30 WITA)</label>
+        </p>
+
+        <p>
+          <strong>Materi yang Paling Ingin Dikuasai (Boleh lebih dari satu):</strong><br>
+          <input type="checkbox" id="topik-html" name="topik[]" value="html">
+          <label for="topik-html">Struktur HTML5 &amp; Form</label><br>
+
+          <input type="checkbox" id="topik-css" name="topik[]" value="css">
+          <label for="topik-css">Desain Tampilan CSS &amp; Layouting</label><br>
+
+          <input type="checkbox" id="topik-js" name="topik[]" value="javascript">
+          <label for="topik-js">Interaktivitas JavaScript</label>
+        </p>
+
+        <p>
+          <label for="motivasi">Motivasi Mengikuti Workshop:</label><br>
+          <textarea 
+            id="motivasi" 
+            name="motivasi" 
+            rows="4" 
+            cols="45" 
+            placeholder="Ceritakan singkat tujuan Anda belajar pemrograman web..."
+            required
+          ></textarea>
+        </p>
+      </fieldset>
+
+      <br>
+
+      <!-- PERSETUJUAN & TOMBOL AKSI -->
+      <p>
+        <input type="checkbox" id="setuju" name="persetujuan" required>
+        <label for="setuju">Saya menyatakan data yang diisi di atas adalah benar.</label>
+      </p>
+
+      <p>
+        <button type="submit">Kirim Pendaftaran</button>
+        <button type="reset">Ulangi / Kosongkan Form</button>
+      </p>
+
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    <p><small>&copy; 2026 Kelas Pemrograman Web Dasar — Output Praktik Pertemuan 3.</small></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paket Kelas Web - Flexbox Pricing Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR DENGAN FLEXBOX -->
+  <header class="navbar">
+    <div class="logo">DevAcademy</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Kurikulum</a></li>
+        <li><a href="#" class="active">Harga</a></li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="container">
+    <div class="section-header">
+      <h1>Pilih Paket Belajar Anda</h1>
+      <p>Investasi terbaik untuk menguasai HTML, CSS, dan JavaScript dari dasar hingga mahir.</p>
+    </div>
+
+    <!-- WADAH FLEXBOX UNTUK 3 KARTU HARGA -->
+    <section class="pricing-grid">
+
+      <!-- Kartu 1: Basic -->
+      <div class="card">
+        <h2 class="plan-name">Starter</h2>
+        <p class="price">Gratis</p>
+        <p class="plan-desc">Cocok untuk pemula yang baru mencoba dasar coding web.</p>
+        <ul class="features">
+          <li>✓ Akses Materi HTML Dasar</li>
+          <li>✓ 3 Latihan Praktik Mandiri</li>
+          <li>✓ Akses Grup Diskusi Umum</li>
+        </ul>
+        <a href="#" class="btn btn-outline">Mulai Gratis</a>
+      </div>
+
+      <!-- Kartu 2: Pro (Unggulan) -->
+      <div class="card card-popular">
+        <span class="badge-popular">Paling Populer</span>
+        <h2 class="plan-name">Bootcamp Pro</h2>
+        <p class="price">Rp 199.000<span>/bulan</span></p>
+        <p class="plan-desc">Kurikulum lengkap 10 pertemuan dengan pendampingan mentor.</p>
+        <ul class="features">
+          <li>✓ Semua Materi HTML, CSS &amp; JS</li>
+          <li>✓ 10 Proyek Praktik Nyata</li>
+          <li>✓ Review Kode oleh Mentor</li>
+          <li>✓ Sertifikat Kelulusan</li>
+        </ul>
+        <a href="#" class="btn btn-primary">Pilih Paket Pro</a>
+      </div>
+
+      <!-- Kartu 3: Intensif -->
+      <div class="card">
+        <h2 class="plan-name">Private 1-on-1</h2>
+        <p class="price">Rp 499.000<span>/bulan</span></p>
+        <p class="plan-desc">Bimbingan privat intensif hingga siap membangun portofolio.</p>
+        <ul class="features">
+          <li>✓ Semua Fasilitas Bootcamp Pro</li>
+          <li>✓ Sesi Privat Mingguan (Zoom)</li>
+          <li>✓ Konsultasi Proyek Akhir</li>
+          <li>✓ Bantuan Persiapan Karier</li>
+        </ul>
+        <a href="#" class="btn btn-outline">Daftar Privat</a>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>
